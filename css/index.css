@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border: 1px solid;
+}
+
+header img {
+    max-width: 100px;
+    width: 100%;
+
+}
+
+.hero {
+
+    display: flex;
+    width: 100%;
+
+}
+
+.hero-contenido {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 40px;
+}
+
+.btn-reservaMesa {
+    border-radius: 10%;
+    background-color: rgb(129, 179, 255);
+    color: white;
+    padding: 5px;
+}
+
+.btn-reservaMesa:hover {
+    background-color: blue;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid;
+    padding: 10px;
+
+}
+
+.menu img {
+    width: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+.nosotros {
+    display: flex;
+    margin-top: 5%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.testimonios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 5%;
+}
+
+.testimonios article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.testimonios img {
+    width: 50%;
+    height: 50%;
+}
+
+.reserva {
+    display: grid;
+    justify-content: center;
+}
+
+.reserva h2 {
+    text-align: center;
+    margin-bottom: 5%;
+
+}
+
+.formulario {
+    display: grid;
+    justify-content: center;
+    border: 1px solid;
+    padding: 30px;
+    border-radius: 5%;
+}
+
+.formulario input {
+    margin-bottom: 5%;
+    border-radius: 6px;
+    background: #525e6e;
+    color: white;
+}
+
+.conten-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-reserva {
+    width: 60%;
+    padding: 5%;
+    border-radius: 5%;
+    background-color: rgb(91, 91, 253);
+    color: white;
+}
+
+.btn-reserva:hover {
+    background-color: rgb(126, 126, 247);
+}
+
+
+footer {
+    display: flex;
+    margin-top: 10%;
+    justify-content: space-between;
+}
